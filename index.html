@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="light dark">
+    <meta name="color-scheme" content="light">
     <meta name="theme-color" content="#FFFFFF">
     <meta name="description" content="Jinkai Zhang — Zhejiang University Turing Class. Research intern at ZJU3DV, focusing on embodied intelligence.">
     <title>Jinkai Zhang — The0xKa1</title>
-    <script src="./js/theme.js"></script>
     <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png">
     <link rel="preload" href="./fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,14 +17,9 @@
     <script src="./js/scroll-reveal.js" defer></script>
     <script src="./js/project-media.js" defer></script>
     <script src="./js/ocean-motion.js" defer></script>
-    <script src="./js/star-dust.js" defer></script>
     <script src="./js/cursor-follow.js" defer></script>
 </head>
 <body id="top">
-    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-        <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z"/></svg>
-        <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
-    </button>
     <a class="skip-link" href="#main">Skip to content</a>
     <main class="page" id="main">
         <section class="profile" aria-labelledby="profile-name">
@@ -42,9 +36,6 @@
             </header>
 
             <div class="profile-artwork">
-                <div class="night-artwork">
-                    <button class="night-interaction" type="button" aria-label="Create a little stardust" hidden></button>
-                </div>
                 <img
                     class="ocean"
                     src="./assets/images/klein-blue-ocean-v2.png"
@@ -84,7 +75,28 @@
                 <h2 id="research-title">Research</h2>
             </header>
 
-            <article class="project" aria-labelledby="supernav-title" data-reveal>
+            <article class="project paper" aria-labelledby="supernav15-title" data-reveal>
+                <div class="project-media project-video">
+                    <video class="overview-video" controls muted loop playsinline preload="metadata" data-video-preview poster="./assets/projects/supernav-1.5/overview-poster.webp" width="1920" height="1080" aria-label="SuperNav-1.5 overview: structured spatial memory for robot navigation">
+                        <source src="./assets/projects/supernav-1.5/overview.mp4" type="video/mp4">
+                        <a href="./assets/projects/supernav-1.5/overview.mp4">Watch the SuperNav-1.5 overview video</a>
+                    </video>
+                </div>
+                <div class="project-copy">
+                    <p class="eyebrow">EMBODIED NAVIGATION · SPATIAL MEMORY</p>
+                    <h3 id="supernav15-title">SuperNav-1.5: Structured Spatial Memory for Agentic Navigation Systems</h3>
+                    <p class="paper-authors">Jiarui Guo, <strong class="paper-self">Jinkai Zhang</strong>, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou</p>
+                    <p class="paper-venue"><em>arXiv preprint</em> arXiv:2611.29912, 2026</p>
+                    <p class="project-description">An area-segmented occupancy map with agent-maintained memory nodes links scene recall to executable routes, so the agent explores efficiently, reaches successive goals, and reuses memory across sessions.</p>
+                    <div class="project-links">
+                        <a class="project-link" href="https://arxiv.org/abs/2611.29912" target="_blank" rel="noopener noreferrer">Paper <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg></a>
+                        <a class="project-link" href="https://zju3dv.github.io/SuperNav-1.5/" target="_blank" rel="noopener noreferrer">Project <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg></a>
+                        <a class="project-link" href="https://github.com/zju3dv/SuperNav" target="_blank" rel="noopener noreferrer">Code <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project paper" aria-labelledby="supernav-title" data-reveal>
                 <div class="project-media project-video">
                     <video class="overview-video" controls autoplay muted loop playsinline preload="metadata" poster="./assets/projects/supernav/overview-poster.webp" width="1920" height="1080" aria-label="SuperNav overview: robot navigation in real and simulated environments">
                         <source src="./assets/projects/supernav/overview-960.mp4" type="video/mp4" media="(max-width: 700px)">
@@ -93,15 +105,20 @@
                     </video>
                 </div>
                 <div class="project-copy">
-                    <p class="eyebrow">EMBODIED NAVIGATION</p>
+                    <p class="eyebrow">EMBODIED NAVIGATION · AGENTIC SYSTEM</p>
                     <h3 id="supernav-title">SuperNav: An Agentic Navigation System for Any Task in Any Scene</h3>
-                    <p class="project-description">Multimodal reasoning and tool use for navigation across different tasks and environments.</p>
-                    <a class="project-link" href="https://zju3dv.github.io/SuperNav/" target="_blank" rel="noopener noreferrer">
-                        Project
-                        <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg>
-                    </a>
+                    <p class="paper-authors"><strong class="paper-self">Jinkai Zhang</strong>, Jingyi Xu, Yuanhong Yu, Jiarui Guo, Ruizhen Hu, Hujun Bao, Xiaowei Zhou, Sida Peng<sup title="Corresponding author">†</sup></p>
+                    <p class="paper-venue"><em>arXiv preprint</em> arXiv:2610.12126, 2026</p>
+                    <p class="project-description">A pretrained multimodal model directs navigation through tool use, task-progress tracking, and context management, handling single-object, multi-object, and demand-driven tasks without navigation-specific fine-tuning.</p>
+                    <div class="project-links">
+                        <a class="project-link" href="https://arxiv.org/abs/2610.12126" target="_blank" rel="noopener noreferrer">Paper <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg></a>
+                        <a class="project-link" href="https://zju3dv.github.io/SuperNav/" target="_blank" rel="noopener noreferrer">Project <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg></a>
+                        <a class="project-link" href="https://github.com/zju3dv/SuperNav" target="_blank" rel="noopener noreferrer">Code <svg class="icon" aria-hidden="true"><use href="./assets/icons/fontawesome/sprite.svg#arrow-up-right-from-square"/></svg></a>
+                    </div>
                 </div>
             </article>
+
+            <p class="paper-note">† Corresponding author</p>
 
         </section>
 

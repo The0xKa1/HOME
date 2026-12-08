@@ -34,3 +34,11 @@ No project posters are used.
 - Copied unchanged on 2026-10-18 from `/Users/zhangjinkai/workspace/monopoly/public/assets/demo/`; file hashes and provenance are in `monopoly/manifest.json`.
 - Recorded from isolated local games using that repository's `scripts/record-demo.mjs`, edited with `scripts/render-demo.mjs` and FFmpeg. Includes controlled dice and an event deck configured for the demo; no user saves are used.
 - Project-original game UI, pixel artwork and animations; ZCOOL KuaiLe font (SIL OFL), Lucide icons (ISC). No external footage or music.
+
+## SuperNav-1.5
+
+- Project: https://zju3dv.github.io/SuperNav-1.5/
+- Paper: https://arxiv.org/abs/2611.29912
+- `supernav-1.5/overview.mp4`: https://raw.githubusercontent.com/bugByteMe/SuperNav-1.5-assets/main/assets/overview/supernav-1.5-overview.mp4
+- `supernav-1.5/overview-poster.webp`: https://zju3dv.github.io/SuperNav-1.5/assets/overview/supernav-1.5-overview.webp (1920 × 1080)
+- Copied unchanged on 2026-12-08 from the sources used by the official overview video.
